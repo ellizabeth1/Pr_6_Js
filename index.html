@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Автомобілі – Магазин</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Автомобільний Магазин</h1>
+            <div class="cart-icon" id="cartIcon">
+                <i class="fas fa-shopping-cart"></i>
+                <span id="cartCount">0</span>
+            </div>
+        </header>
+
+        <main class="products">
+            <div class="product-card">
+                <img src="images/toyota_camry.jpg" alt="Toyota Camry">
+                <h3>Toyota Camry</h3>
+                <p class="price">25 000 $</p>
+                <button class="add-to-cart" data-name="Toyota Camry" data-price="25000">
+                    Додати у корзину
+                </button>
+            </div>
+
+            <div class="product-card">
+                <img src="images/honda_civic.jpg" alt="Honda Civic">
+                <h3>Honda Civic</h3>
+                <p class="price">22 000 $</p>
+                <button class="add-to-cart" data-name="Honda Civic" data-price="22000">
+                    Додати у корзину
+                </button>
+            </div>
+
+            <div class="product-card">
+                <img src="images/ford_mustang.jpg" alt="Ford Mustang">
+                <h3>Ford Mustang</h3>
+                <p class="price">35 000 $</p>
+                <button class="add-to-cart" data-name="Ford Mustang" data-price="35000">
+                    Додати у корзину
+                </button>
+            </div>
+        </main>
+    </div>
+
+    <!-- Модальні вікна -->
+    <div id="quantityModal" class="modal">
+        <div class="modal-content">
+            <h3>Вкажіть кількість:</h3>
+            <input type="number" id="quantityInput" min="1" value="1">
+            <div class="modal-buttons">
+                <button id="addToCartBtn">Додати</button>
+                <button id="cancelBtn">Скасувати</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="successModal" class="modal">
+        <div class="modal-content">
+            <h3>Товар додано в корзину!</h3>
+            <div class="modal-buttons">
+                <button id="goToCartBtn">Перейти в корзину</button>
+                <button id="continueShoppingBtn">Продовжити покупки</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

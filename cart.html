@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Корзина</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Корзина</h1>
+            <a href="index.html" class="back-link">
+                Повернутись до покупок
+            </a>
+        </header>
+
+        <div id="cartItems" class="cart-items">
+            <!-- Тут будуть товари -->
+        </div>
+
+        <div class="cart-total" id="cartTotal" style="display:none;">
+            <strong>Разом до сплати: <span id="totalSum">0</span> $</strong>
+        </div>
+
+        <div class="cart-actions">
+            <button id="payBtn" class="btn">Оплатити</button>
+            <a href="index.html" class="btn">Продовжити покупки</a>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
